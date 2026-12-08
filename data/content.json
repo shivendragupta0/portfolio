@@ -1,0 +1,335 @@
+{
+  "profile": {
+    "name": "Shivendra Gupta",
+    "shortName": "Shivendra",
+    "badge": "Open to new opportunities",
+    "titleLine1": "Full Stack",
+    "titleLine2": "Developer",
+    "typingWords": [
+      "Laravel Developer",
+      "Vue.js Developer",
+      "Filament Expert",
+      "Gen AI Integrator"
+    ],
+    "intro": "I build scalable eCommerce, ERP, CRM and multi-tenant SaaS applications with PHP, Laravel and Vue.js.",
+    "heroTags": [
+      "Laravel",
+      "Vue.js",
+      "Filament",
+      "GraphQL",
+      "Gen AI"
+    ],
+    "location": "Noida, India",
+    "email": "shivendraorai210@gmail.com",
+    "phone": "+91 73929 16701",
+    "resumeUrl": "/Shivendra_Gupta_Resume.pdf",
+    "photo": "/images/profile.webp",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/shivendragupta0"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/shivendra-gupta-831095214"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/ShivendraGupta0"
+      }
+    ]
+  },
+  "about": {
+    "heading": "About Me",
+    "text": "Full Stack Developer with 4 years of experience in PHP, Laravel, Vue.js and Filament. At Webkul Software I grew from Trainee Software Engineer to Software Engineer, working on open-source platforms Bagisto and Krayin CRM, Aureous ERP, ERP connectors and a multi-tenant Employee Reward System. I work across REST and GraphQL APIs, MySQL and PostgreSQL, AWS, Docker and CI/CD, and I integrate Generative AI with the Laravel AI SDK.",
+    "quote": "Clean code, clear interfaces, and products people enjoy using.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "Years of experience"
+      },
+      {
+        "value": "4",
+        "label": "Major products"
+      },
+      {
+        "value": "2",
+        "label": "Promotions at Webkul"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Webkul Software Pvt. Ltd.",
+      "location": "Noida, India",
+      "period": "Sep 2024 - Dec 2026",
+      "points": [
+        "Led the complete redevelopment of Bagisto 2.0, an open-source Laravel and Vue.js eCommerce platform, with a responsive interface and improved UX.",
+        "Architected the GraphQL API layer and shipped multi-seller marketplace, multi-tenant SaaS and PWA capabilities.",
+        "Engineered Aureous ERP (inventory, HR, payroll, billing, reporting) with Laravel and Filament, and built ERP connectors.",
+        "Designed a multi-tenant Employee Management and Reward System with 12 modules.",
+        "Integrated Generative AI using the Laravel AI SDK and Claude agents and skills, and applied AEO (Answer Engine Optimisation).",
+        "Delivered client customisations and automated deployment and testing with AWS, Docker, Linux, CI/CD and Playwright."
+      ],
+      "tags": [
+        "Filament",
+        "GraphQL",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Playwright",
+        "Laravel AI SDK"
+      ]
+    },
+    {
+      "role": "Associate Software Engineer",
+      "company": "Webkul Software Pvt. Ltd.",
+      "location": "Noida, India",
+      "period": "Jun 2023 - Sep 2024",
+      "points": [
+        "Built features for Bagisto eCommerce and Krayin CRM using Laravel, Vue.js, MySQL and Tailwind CSS.",
+        "Created Bagisto modules, including multiple payment gateway and shipping method integrations.",
+        "Documented REST APIs with Swagger and Postman, improving frontend and backend integration."
+      ],
+      "tags": [
+        "Laravel",
+        "Vue.js",
+        "MySQL",
+        "REST API",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "role": "Trainee Software Engineer",
+      "company": "Webkul Software Pvt. Ltd.",
+      "location": "Noida, India",
+      "period": "Dec 2022 - Jun 2023",
+      "points": [
+        "Contributed to Bagisto modules with PHP, JavaScript and SQL, using Git with GitHub and GitLab."
+      ],
+      "tags": [
+        "PHP",
+        "JavaScript",
+        "SQL",
+        "GitHub",
+        "GitLab"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "bagisto",
+      "title": "Bagisto",
+      "subtitle": "Open-source Laravel eCommerce platform",
+      "description": "Open-source eCommerce platform built on Laravel and Vue.js, with 28K+ stars on GitHub. I led the Bagisto 2.0 redevelopment and worked on its APIs, marketplace and storefront.",
+      "image": "/images/projects/bagisto.webp",
+      "icon": "cart",
+      "liveUrl": "https://bagisto.com",
+      "codeUrl": "https://github.com/bagisto/bagisto",
+      "tech": [
+        "PHP",
+        "Laravel 12",
+        "Vue.js",
+        "Tailwind CSS",
+        "GraphQL",
+        "Swagger"
+      ],
+      "features": [
+        "Bagisto 2.0 redevelopment with a responsive UI and improved UX",
+        "REST API and GraphQL API for storefronts and headless commerce",
+        "Multi-seller marketplace, multi-tenant SaaS and PWA",
+        "Payment gateway and shipping method integrations",
+        "Product management, multi-channel selling and custom theming"
+      ]
+    },
+    {
+      "slug": "aureous-erp",
+      "title": "Aureous ERP",
+      "subtitle": "Enterprise resource planning",
+      "description": "A full-featured ERP built with Laravel and Filament, plus connectors that link ERP data with other systems.",
+      "image": "",
+      "icon": "erp",
+      "liveUrl": "",
+      "codeUrl": "",
+      "tech": [
+        "Laravel",
+        "Filament",
+        "Tailwind CSS",
+        "MySQL",
+        "Docker"
+      ],
+      "features": [
+        "Inventory management",
+        "HR and payroll",
+        "Billing and reporting",
+        "Role-based access control",
+        "ERP connectors"
+      ]
+    },
+    {
+      "slug": "employee-reward-system",
+      "title": "Employee Reward System",
+      "subtitle": "Multi-tenant SaaS for rewards and recognition",
+      "description": "A multi-tenant SaaS for employee management and rewards, with 12 modules covering recognition, feedback and appraisals.",
+      "image": "",
+      "icon": "award",
+      "liveUrl": "",
+      "codeUrl": "",
+      "tech": [
+        "Laravel",
+        "Filament",
+        "Tailwind CSS",
+        "MySQL",
+        "Docker"
+      ],
+      "features": [
+        "Awards, bonuses and incentives",
+        "Nominations and posts",
+        "Surveys and appraisals",
+        "Reporting",
+        "Checkout"
+      ]
+    },
+    {
+      "slug": "krayin-crm",
+      "title": "Krayin CRM",
+      "subtitle": "Open-source Laravel CRM",
+      "description": "Open-source CRM built on Laravel and Vue.js, with 24K+ stars on GitHub.",
+      "image": "/images/projects/krayin.webp",
+      "icon": "crm",
+      "liveUrl": "https://krayincrm.com",
+      "codeUrl": "https://github.com/krayin/laravel-crm",
+      "tech": [
+        "Laravel",
+        "Vue.js",
+        "Tailwind CSS",
+        "Docker"
+      ],
+      "features": [
+        "Lead tracking",
+        "Contact management",
+        "Pipeline monitoring",
+        "Analytics dashboards"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Stripe Professional Payments Architect",
+      "issuer": "Stripe",
+      "date": "Issued Sep 2026 · Valid until Sep 2028",
+      "credentialId": "194636591",
+      "image": "/images/certificates/stripe-payments-architect.jpg",
+      "url": "/images/certificates/stripe-payments-architect.pdf"
+    },
+    {
+      "title": "Stripe Professional Payments Developer",
+      "issuer": "Stripe",
+      "date": "Issued Jul 2026",
+      "credentialId": "190114772",
+      "image": "/images/certificates/stripe-payments-developer.jpg",
+      "url": "/images/certificates/stripe-payments-developer.jpg"
+    },
+    {
+      "title": "AI Fluency: Framework & Foundations",
+      "issuer": "Anthropic",
+      "date": "Certificate of completion",
+      "credentialId": "",
+      "image": "/images/certificates/anthropic-ai-fluency.jpg",
+      "url": "/images/certificates/anthropic-ai-fluency.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Backend",
+      "items": [
+        "PHP",
+        "Laravel",
+        "Filament",
+        "REST API",
+        "GraphQL",
+        "Lighthouse",
+        "MySQL",
+        "PostgreSQL",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "Vue.js",
+        "JavaScript",
+        "Blade",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "PWA"
+      ]
+    },
+    {
+      "group": "DevOps & Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Docker",
+        "AWS",
+        "Linux",
+        "CI/CD",
+        "Playwright",
+        "Swagger",
+        "Postman"
+      ]
+    },
+    {
+      "group": "Generative AI",
+      "items": [
+        "Laravel AI SDK",
+        "AEO",
+        "Claude Agents & Skills",
+        "AI Integrations",
+        "Claude AI",
+        "GitHub Copilot",
+        "OpenAI Codex"
+      ]
+    },
+    {
+      "group": "Architecture",
+      "items": [
+        "Multi-Tenant SaaS",
+        "Multi-Seller Marketplace",
+        "Modular Packages",
+        "Design Systems"
+      ]
+    },
+    {
+      "group": "Design",
+      "items": [
+        "Figma",
+        "Adobe XD",
+        "WCAG 2.1/2.2",
+        "ARIA",
+        "Responsive Design"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech, Computer Science and Engineering",
+      "school": "S R Group of Institutions, Jhansi (AKTU)",
+      "period": "2018 - 2022",
+      "score": "74.6%"
+    },
+    {
+      "degree": "Class XII",
+      "school": "Saraswati Vidya Mandir Inter College, Orai (UP Board)",
+      "period": "2018",
+      "score": "82.6%"
+    }
+  ],
+  "contact": {
+    "heading": "Contact Me",
+    "text": "Have a project or a role in mind? Send me a message and I'll get back to you."
+  }
+}
