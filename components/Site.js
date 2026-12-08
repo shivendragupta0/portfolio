@@ -92,6 +92,12 @@ function CodeWindow({ profile }) {
 function ContactForm({ email }) {
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
   const [error, setError] = useState('');
+  // Hide the success message a few seconds after the mail is sent.
+  useEffect(() => {
+    if (status !== 'sent') return;
+    const timer = setTimeout(() => setStatus('idle'), 5000);
+    return () => clearTimeout(timer);
+  }, [status]);
   async function submit(e) {
     e.preventDefault();
     const form = e.currentTarget;
