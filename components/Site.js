@@ -88,16 +88,29 @@ function CodeWindow({ profile }) {
   );
 }
 
-// No backend: the form opens the visitor's email app with the message filled in.
+// Posts to app/api/contact/route.js, which emails the message with Nodemailer.
 function ContactForm({ email }) {
-  const [sent, setSent] = useState(false);
-  function submit(e) {
+  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
+  const [error, setError] = useState('');
+  async function submit(e) {
     e.preventDefault();
-    const f = Object.fromEntries(new FormData(e.currentTarget));
-    const subject = `Portfolio enquiry from ${f.name}`;
-    const body = `${f.message}\n\n${f.name}\n${f.email}`;
-    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setSent(true);
+    const form = e.currentTarget;
+    setStatus('sending');
+    setError('');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || 'Could not send your message.');
+      form.reset();
+      setStatus('sent');
+    } catch (err) {
+      setError(err.message);
+      setStatus('error');
+    }
   }
   return (
     <form className="card form" onSubmit={submit}>
@@ -105,8 +118,13 @@ function ContactForm({ email }) {
       <input name="name" placeholder="Your name" required maxLength={100} />
       <input name="email" type="email" placeholder="Your email" required maxLength={200} />
       <textarea name="message" placeholder="Your message" rows={5} required maxLength={3000} />
-      <button className="btn primary full" data-magnetic>Send message <Send size={16} /></button>
-      {sent && <p className="form-msg ok">Your email app should open with the message ready to send. If it doesn&apos;t, email me at {email}.</p>}
+      {/* Honeypot for spam bots: hidden from people and screen readers. */}
+      <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px' }} />
+      <button className="btn primary full" data-magnetic disabled={status === 'sending'}>
+        {status === 'sending' ? 'Sending…' : 'Send message'} <Send size={16} />
+      </button>
+      {status === 'sent' && <p className="form-msg ok">Thanks! Your message was sent. I&apos;ll get back to you soon.</p>}
+      {status === 'error' && <p className="form-msg err">{error} You can also email me at {email}.</p>}
     </form>
   );
 }
